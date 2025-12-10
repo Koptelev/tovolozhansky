@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes"/>
+  <title>Резюме — Товоложанский Николай Владимирович</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', 'Montserrat', sans-serif;
+      background: #f8f9fa;
+      color: #2d3748;
+      line-height: 1.7;
+      padding: 0;
+      margin: 0;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 50px 30px;
+      background: #ffffff;
+      box-shadow: 0 0 30px rgba(0,0,0,0.08);
+    }
+    header {
+      background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
+      color: white;
+      padding: 45px 40px;
+      border-radius: 12px;
+      margin-bottom: 40px;
+      box-shadow: 0 4px 20px rgba(30, 58, 138, 0.3);
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 200px;
+      height: 200px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 50%;
+      transform: translate(30%, -30%);
+    }
+    header h1 {
+      font-size: 36px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      letter-spacing: -0.5px;
+      position: relative;
+      z-index: 1;
+    }
+    header p, header .contacts {
+      font-size: 15px;
+      opacity: 0.95;
+      position: relative;
+      z-index: 1;
+    }
+    .contacts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      margin-top: 10px;
+      align-items: center;
+    }
+    .contacts span {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .contacts span::before {
+      content: "•";
+      margin: 0;
+      color: rgba(255,255,255,0.6);
+      font-size: 12px;
+    }
+    .contacts span:first-child::before { display: none; }
+    .contacts a {
+      color: white;
+      text-decoration: underline;
+      text-decoration-color: rgba(255,255,255,0.5);
+      transition: text-decoration-color 0.3s;
+      -webkit-tap-highlight-color: rgba(255,255,255,0.2);
+    }
+    .contacts a:hover {
+      text-decoration-color: white;
+    }
+    .contacts a:active {
+      opacity: 0.8;
+    }
+    header .info-line {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255,255,255,0.2);
+      font-size: 14px;
+    }
+
+    .section {
+      margin-bottom: 42px;
+      page-break-inside: avoid;
+      orphans: 3;
+      widows: 3;
+    }
+    .section h2 {
+      font-size: 24px;
+      font-weight: 700;
+      color: #1e3a8a;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 3px solid #1e3a8a;
+      position: relative;
+      letter-spacing: -0.3px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .section h2::before {
+      content: '';
+      width: 4px;
+      height: 24px;
+      background: #1e3a8a;
+      border-radius: 2px;
+    }
+    .section h2::after {
+      content: '';
+      position: absolute;
+      bottom: -3px;
+      left: 0;
+      width: 60px;
+      height: 3px;
+      background: #3b82f6;
+    }
+    .section ul {
+      padding-left: 0;
+      margin-bottom: 16px;
+      list-style: none;
+    }
+    .section li {
+      margin-bottom: 12px;
+      padding-left: 24px;
+      position: relative;
+      line-height: 1.8;
+    }
+    .section li::before {
+      content: '▸';
+      position: absolute;
+      left: 0;
+      color: #1e3a8a;
+      font-size: 14px;
+      top: 2px;
+    }
+    .section p {
+      margin-bottom: 12px;
+      line-height: 1.8;
+    }
+    .section strong {
+      color: #1e3a8a;
+      font-weight: 600;
+    }
+
+    .target-position {
+      background: #f0f4ff;
+      padding: 24px 28px;
+      border-radius: 10px;
+      border-left: 4px solid #1e3a8a;
+      margin-bottom: 20px;
+      page-break-inside: avoid;
+    }
+    .target-position p {
+      font-size: 18px;
+      font-weight: 600;
+      color: #1e3a8a;
+      margin-bottom: 16px;
+    }
+    .target-position ul {
+      margin-top: 12px;
+    }
+    .target-position li {
+      margin-bottom: 10px;
+    }
+
+    .about-me {
+      background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+      padding: 32px 36px;
+      border-radius: 12px;
+      border: 2px solid #e0e7ff;
+      margin-bottom: 20px;
+      position: relative;
+      box-shadow: 0 2px 10px rgba(30, 58, 138, 0.05);
+      page-break-inside: avoid;
+      orphans: 3;
+      widows: 3;
+    }
+    .about-me::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 5px;
+      height: 100%;
+      background: linear-gradient(180deg, #1e3a8a 0%, #3b82f6 100%);
+      border-radius: 12px 0 0 12px;
+    }
+    .about-me p {
+      font-size: 16px;
+      line-height: 1.9;
+      color: #334155;
+      margin-bottom: 16px;
+      text-align: justify;
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+    }
+    .about-me p:last-child {
+      margin-bottom: 0;
+    }
+    .about-me strong {
+      color: #1e3a8a;
+      font-weight: 600;
+    }
+
+    .experience-item {
+      margin-bottom: 36px;
+      padding: 24px;
+      background: #fafbfc;
+      border-radius: 10px;
+      border: 1px solid #e5e7eb;
+      transition: box-shadow 0.3s, transform 0.2s;
+      page-break-inside: avoid;
+      orphans: 3;
+      widows: 3;
+    }
+    .experience-item:hover {
+      box-shadow: 0 4px 12px rgba(30, 58, 138, 0.1);
+      transform: translateY(-2px);
+    }
+    .experience-title {
+      font-weight: 700;
+      font-size: 19px;
+      color: #1e3a8a;
+      margin-bottom: 6px;
+      line-height: 1.4;
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+    }
+    .experience-subtitle {
+      font-style: normal;
+      color: #64748b;
+      margin: 0 0 16px;
+      font-size: 14px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .experience-subtitle::before {
+      content: '▸';
+      font-style: normal;
+      color: #3b82f6;
+      font-weight: bold;
+    }
+    .experience-item ul {
+      margin-top: 12px;
+    }
+    .experience-item li {
+      margin-bottom: 10px;
+      color: #475569;
+    }
+
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .skill-tag {
+      background: linear-gradient(135deg, #e0e7ff 0%, #c7d2fe 100%);
+      color: #1e3a8a;
+      padding: 8px 16px;
+      border-radius: 25px;
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid rgba(30, 58, 138, 0.1);
+      transition: all 0.2s;
+    }
+    .skill-tag:hover {
+      background: linear-gradient(135deg, #c7d2fe 0%, #a5b4fc 100%);
+      transform: translateY(-1px);
+      box-shadow: 0 2px 8px rgba(30, 58, 138, 0.2);
+    }
+
+    .education-item, .additional-item {
+      background: #f8f9fa;
+      padding: 20px 24px;
+      border-radius: 8px;
+      margin-bottom: 16px;
+      border-left: 3px solid #1e3a8a;
+      transition: all 0.2s;
+    }
+    .education-item:hover, .additional-item:hover {
+      background: #f1f5f9;
+      border-left-color: #3b82f6;
+      box-shadow: 0 2px 8px rgba(30, 58, 138, 0.1);
+    }
+    .education-item strong, .additional-item strong {
+      display: inline-block;
+      min-width: 80px;
+      color: #1e3a8a;
+      font-weight: 600;
+    }
+    .education-item div, .additional-item p {
+      line-height: 1.8;
+      color: #475569;
+    }
+
+    footer {
+      margin-top: 50px;
+      padding-top: 30px;
+      font-size: 13px;
+      color: #94a3b8;
+      text-align: center;
+      border-top: 1px solid #e5e7eb;
+    }
+
+    @media print {
+      @page {
+        size: A4;
+        margin: 15mm 15mm 15mm 15mm;
+        orphans: 3;
+        widows: 3;
+      }
+      
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        color-adjust: exact !important;
+      }
+      
+      body {
+        background: white;
+        font-size: 12pt;
+        line-height: 1.5;
+      }
+      
+      .container {
+        max-width: 100%;
+        box-shadow: none;
+        padding: 0;
+        margin: 0;
+      }
+      
+      header {
+        page-break-inside: avoid;
+        page-break-after: avoid;
+        margin-bottom: 20px;
+        padding: 25px 30px;
+        background: #1e3a8a !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      
+      .section {
+        page-break-inside: avoid;
+        margin-bottom: 25px;
+        orphans: 3;
+        widows: 3;
+      }
+      
+      .section h2 {
+        page-break-after: avoid;
+        page-break-inside: avoid;
+        margin-bottom: 15px;
+        padding-bottom: 8px;
+      }
+      
+      .target-position {
+        page-break-inside: avoid;
+        margin-bottom: 15px;
+        padding: 20px 24px;
+        background: #f0f4ff !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      
+      .about-me {
+        page-break-inside: avoid;
+        margin-bottom: 15px;
+        padding: 24px 28px;
+        background: #f8fafc !important;
+        border: 1px solid #e0e7ff !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      
+      .about-me p {
+        page-break-inside: avoid;
+        orphans: 3;
+        widows: 3;
+      }
+      
+      .experience-item {
+        page-break-inside: avoid;
+        page-break-before: auto;
+        margin-bottom: 20px;
+        padding: 20px;
+        background: #fafbfc !important;
+        border: 1px solid #e5e7eb !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      
+      .experience-item ul {
+        page-break-inside: avoid;
+      }
+      
+      .experience-item li {
+        page-break-inside: avoid;
+        orphans: 2;
+        widows: 2;
+      }
+      
+      .skills-list {
+        page-break-inside: avoid;
+      }
+      
+      .skill-tag {
+        background: #e0e7ff !important;
+        border: 1px solid #c7d2fe !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      
+      .education-item, .additional-item {
+        page-break-inside: avoid;
+        margin-bottom: 12px;
+        padding: 16px 20px;
+        background: #f8f9fa !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      
+      .section ul {
+        page-break-inside: avoid;
+      }
+      
+      .section li {
+        page-break-inside: avoid;
+        orphans: 2;
+        widows: 2;
+      }
+      
+      footer {
+        page-break-inside: avoid;
+        margin-top: 30px;
+        padding-top: 20px;
+      }
+      
+      /* Убираем hover эффекты при печати */
+      .experience-item:hover,
+      .education-item:hover,
+      .additional-item:hover,
+      .skill-tag:hover {
+        transform: none;
+        box-shadow: none;
+      }
+      
+      /* Оптимизация для экономии места */
+      .section {
+        margin-bottom: 20px;
+      }
+      
+      header h1 {
+        font-size: 28pt;
+      }
+      
+      .section h2 {
+        font-size: 18pt;
+      }
+      
+      .experience-title {
+        font-size: 14pt;
+      }
+    }
+
+    /* Планшеты и небольшие экраны */
+    @media (max-width: 1024px) {
+      .container {
+        padding: 40px 25px;
+      }
+      header {
+        padding: 35px 30px;
+      }
+      header h1 {
+        font-size: 32px;
+      }
+      .section h2 {
+        font-size: 22px;
+      }
+      .about-me {
+        padding: 28px 30px;
+      }
+      .target-position {
+        padding: 22px 24px;
+      }
+    }
+
+    /* Планшеты в портретной ориентации */
+    @media (max-width: 768px) {
+      body {
+        font-size: 15px;
+        line-height: 1.6;
+      }
+      
+      .container {
+        padding: 25px 20px;
+        box-shadow: none;
+      }
+      
+      header {
+        padding: 28px 22px;
+        margin-bottom: 30px;
+        border-radius: 10px;
+      }
+      
+      header h1 {
+        font-size: 26px;
+        margin-bottom: 10px;
+        line-height: 1.3;
+      }
+      
+      header p, header .contacts {
+        font-size: 14px;
+      }
+      
+      header .info-line {
+        font-size: 13px;
+        margin-top: 14px;
+        padding-top: 14px;
+      }
+      
+      .contacts {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        margin-top: 12px;
+      }
+      
+      .contacts span {
+        width: 100%;
+      }
+      
+      .contacts span::before {
+        display: none;
+      }
+      
+      .contacts a {
+        word-break: break-all;
+      }
+      
+      .section {
+        margin-bottom: 32px;
+      }
+      
+      .section h2 {
+        font-size: 20px;
+        margin-bottom: 16px;
+        padding-bottom: 10px;
+        flex-wrap: wrap;
+      }
+      
+      .section h2::before {
+        width: 3px;
+        height: 20px;
+      }
+      
+      .section h2::after {
+        width: 50px;
+      }
+      
+      .target-position {
+        padding: 20px 22px;
+        margin-bottom: 18px;
+      }
+      
+      .target-position p {
+        font-size: 16px;
+        margin-bottom: 14px;
+      }
+      
+      .target-position li {
+        font-size: 14px;
+        margin-bottom: 8px;
+      }
+      
+      .about-me {
+        padding: 24px 22px;
+        margin-bottom: 18px;
+      }
+      
+      .about-me p {
+        font-size: 15px;
+        line-height: 1.8;
+        text-align: left;
+        margin-bottom: 14px;
+      }
+      
+      .experience-item {
+        padding: 18px 20px;
+        margin-bottom: 28px;
+      }
+      
+      .experience-title {
+        font-size: 17px;
+        line-height: 1.35;
+        margin-bottom: 8px;
+      }
+      
+      .experience-subtitle {
+        font-size: 13px;
+        margin-bottom: 14px;
+      }
+      
+      .experience-item li {
+        font-size: 14px;
+        line-height: 1.7;
+        margin-bottom: 10px;
+      }
+      
+      .skills-list {
+        gap: 10px;
+        margin-top: 14px;
+      }
+      
+      .skill-tag {
+        font-size: 13px;
+        padding: 7px 14px;
+      }
+      
+      .education-item, .additional-item {
+        padding: 18px 20px;
+        margin-bottom: 14px;
+      }
+      
+      .education-item div, .additional-item p {
+        font-size: 14px;
+        line-height: 1.7;
+      }
+      
+      .education-item strong, .additional-item strong {
+        min-width: 70px;
+        display: inline-block;
+      }
+      
+      footer {
+        margin-top: 40px;
+        padding-top: 25px;
+        font-size: 12px;
+      }
+    }
+
+    /* Мобильные устройства */
+    @media (max-width: 480px) {
+      body {
+        font-size: 14px;
+        line-height: 1.6;
+      }
+      
+      .container {
+        padding: 20px 15px;
+      }
+      
+      header {
+        padding: 24px 18px;
+        margin-bottom: 25px;
+        border-radius: 8px;
+      }
+      
+      header::before {
+        width: 150px;
+        height: 150px;
+      }
+      
+      header h1 {
+        font-size: 22px;
+        margin-bottom: 12px;
+        letter-spacing: -0.3px;
+      }
+      
+      header p, header .contacts {
+        font-size: 13px;
+      }
+      
+      header .info-line {
+        font-size: 12px;
+        margin-top: 12px;
+        padding-top: 12px;
+        line-height: 1.5;
+      }
+      
+      .contacts {
+        gap: 8px;
+        margin-top: 10px;
+      }
+      
+      .section {
+        margin-bottom: 28px;
+      }
+      
+      .section h2 {
+        font-size: 18px;
+        margin-bottom: 14px;
+        padding-bottom: 8px;
+        gap: 8px;
+      }
+      
+      .section h2::before {
+        width: 3px;
+        height: 18px;
+      }
+      
+      .section h2::after {
+        width: 40px;
+        height: 2px;
+      }
+      
+      .target-position {
+        padding: 18px 18px;
+        margin-bottom: 16px;
+        border-left-width: 3px;
+      }
+      
+      .target-position p {
+        font-size: 15px;
+        margin-bottom: 12px;
+      }
+      
+      .target-position ul {
+        margin-top: 10px;
+      }
+      
+      .target-position li {
+        font-size: 13px;
+        margin-bottom: 8px;
+        line-height: 1.6;
+      }
+      
+      .about-me {
+        padding: 20px 18px;
+        margin-bottom: 16px;
+        border-width: 1px;
+      }
+      
+      .about-me::before {
+        width: 4px;
+      }
+      
+      .about-me p {
+        font-size: 14px;
+        line-height: 1.75;
+        margin-bottom: 12px;
+      }
+      
+      .experience-item {
+        padding: 16px 18px;
+        margin-bottom: 24px;
+        border-radius: 8px;
+      }
+      
+      .experience-title {
+        font-size: 15px;
+        line-height: 1.4;
+        margin-bottom: 6px;
+      }
+      
+      .experience-subtitle {
+        font-size: 12px;
+        margin-bottom: 12px;
+        gap: 6px;
+      }
+      
+      .experience-item ul {
+        margin-top: 10px;
+      }
+      
+      .experience-item li {
+        font-size: 13px;
+        line-height: 1.65;
+        margin-bottom: 9px;
+        padding-left: 20px;
+      }
+      
+      .experience-item li::before {
+        font-size: 12px;
+        left: 2px;
+      }
+      
+      .skills-list {
+        gap: 8px;
+        margin-top: 12px;
+      }
+      
+      .skill-tag {
+        font-size: 12px;
+        padding: 6px 12px;
+        border-radius: 20px;
+      }
+      
+      .education-item, .additional-item {
+        padding: 16px 18px;
+        margin-bottom: 12px;
+        border-left-width: 3px;
+      }
+      
+      .education-item div, .additional-item p {
+        font-size: 13px;
+        line-height: 1.7;
+      }
+      
+      .education-item strong, .additional-item strong {
+        min-width: 60px;
+        font-size: 13px;
+      }
+      
+      .section li {
+        font-size: 13px;
+        line-height: 1.65;
+        margin-bottom: 10px;
+        padding-left: 20px;
+      }
+      
+      .section li::before {
+        font-size: 12px;
+        left: 2px;
+      }
+      
+      footer {
+        margin-top: 35px;
+        padding-top: 20px;
+        font-size: 11px;
+      }
+    }
+
+    /* Очень маленькие экраны */
+    @media (max-width: 360px) {
+      .container {
+        padding: 15px 12px;
+      }
+      
+      header {
+        padding: 20px 16px;
+      }
+      
+      header h1 {
+        font-size: 20px;
+      }
+      
+      .section h2 {
+        font-size: 16px;
+      }
+      
+      .target-position,
+      .about-me,
+      .experience-item {
+        padding: 14px 16px;
+      }
+      
+      .skill-tag {
+        font-size: 11px;
+        padding: 5px 10px;
+      }
+    }
+
+    /* Горизонтальная ориентация на мобильных */
+    @media (max-width: 768px) and (orientation: landscape) {
+      .container {
+        padding: 20px 25px;
+      }
+      
+      header {
+        padding: 24px 28px;
+      }
+      
+      header h1 {
+        font-size: 24px;
+      }
+      
+      .section {
+        margin-bottom: 28px;
+      }
+      
+      .section h2 {
+        font-size: 19px;
+      }
+      
+      .experience-item {
+        padding: 18px 22px;
+      }
+    }
+
+    /* Улучшение для touch-устройств */
+    @media (hover: none) and (pointer: coarse) {
+      .experience-item:hover,
+      .education-item:hover,
+      .additional-item:hover {
+        transform: none;
+      }
+      
+      .skill-tag:hover {
+        transform: none;
+      }
+      
+      .contacts a:active {
+        opacity: 0.7;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Товоложанский Николай Владимирович</h1>
+      <div class="contacts">
+        <span>Москва</span>
+        <span>+7 (926) 882-75-47</span>
+        <span>+7 (988) 473-16-92</span>
+        <span><a href="mailto:mars.71@bk.ru">mars.71@bk.ru</a></span>
+      </div>
+      <div class="info-line">Гражданство: Россия • Готов к командировкам • Не готов к переезду</div>
+    </header>
+
+    <section class="section">
+      <h2>Целевая позиция</h2>
+      <div class="target-position">
+        <p>Сотрудник службы экономической безопасности</p>
+        <ul>
+        <li><strong>Специализации:</strong> Специалист службы безопасности</li>
+        <li><strong>Занятость:</strong> Полная занятость</li>
+        <li><strong>График:</strong> Полный день</li>
+        <li><strong>Ожидаемая зарплата:</strong> 150 000 ₽ на руки</li>
+        <li><strong>Готовность к переезду:</strong> Не готов</li>
+        <li><strong>Готовность к командировкам:</strong> Готов</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>О себе</h2>
+      <div class="about-me">
+        <p>
+          Профессионал с <strong>более чем 30-летним опытом</strong> в сфере безопасности, сочетающий уникальный опыт работы в правоохранительных органах и корпоративной безопасности. <strong>18 лет службы в МВД</strong> на руководящей позиции заместителя начальника полиции по оперативной работе позволили сформировать глубокое понимание оперативно-разыскной деятельности, методов расследования и взаимодействия с правоохранительными органами.
+        </p>
+        <p>
+          Успешно применяю накопленный опыт в коммерческом секторе, обеспечивая экономическую безопасность крупных розничных сетей и автоцентров. Специализируюсь на <strong>предотвращении внутреннего фрода, кадровой безопасности и организации комплексной системы защиты активов</strong>. Имею практический опыт руководства коллективами до 26 человек, организации оперативной работы и проведения служебных расследований.
+        </p>
+        <p>
+          <strong>Многократно отмечен наградами</strong> за профессиональные достижения, включая знак «Лучший сотрудник криминальной милиции», медали «За безупречную службу» трёх степеней и медаль «За службу в МУРе». Обладаю навыками системного анализа больших объёмов информации, работы с профессиональными поисковыми системами и построения эффективных систем внутреннего контроля.
+        </p>
+        <p>
+          Готов применить свой опыт и экспертизу для защиты бизнеса от экономических рисков, обеспечения кадровой безопасности и создания надёжной системы предотвращения потерь.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Ключевые компетенции</h2>
+      <div class="skills-list">
+        <span class="skill-tag">Экономическая безопасность</span>
+        <span class="skill-tag">Кадровая безопасность</span>
+        <span class="skill-tag">Проведение внутренних расследований</span>
+        <span class="skill-tag">Взаимодействие с правоохранительными органами</span>
+        <span class="skill-tag">Внутренний контроль</span>
+        <span class="skill-tag">Проверка контрагентов</span>
+        <span class="skill-tag">Аудит безопасности</span>
+        <span class="skill-tag">Уголовное и административное право</span>
+        <span class="skill-tag">Руководство коллективом</span>
+        <span class="skill-tag">Технические системы безопасности</span>
+        <span class="skill-tag">Видеонаблюдение</span>
+        <span class="skill-tag">Управление временем</span>
+        <span class="skill-tag">Водительские права B, C</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Опыт работы — 30 лет 11 месяцев</h2>
+
+      <div class="experience-item">
+        <div class="experience-title">ООО «МВМ» — Специалист службы экономической безопасности</div>
+        <div class="experience-subtitle">Сентябрь 2020 — Настоящее время</div>
+        <ul>
+          <li>Обеспечение кадровой безопасности: отбор кандидатов, выявление и предотвращение рисков со стороны персонала.</li>
+          <li>Координация мероприятий по установлению и поддержанию пропускного, внутриобъектового и иных ограничительных режимов, контроль их соблюдения персоналом и третьими лицами.</li>
+          <li>Проведение обучения персонала по вопросам безопасности.</li>
+          <li>Сбор и анализ информации о признаках и фактах подготовки или совершения хищений ТМЦ на объектах предприятия.</li>
+          <li>Осуществление оперативной деятельности на закрепленных объектах.</li>
+          <li>Разработка и применение комплекса мер организационно-правового характера, направленных на нейтрализацию и устранение факторов, способствующих злоупотреблениям внутренним фродом.</li>
+          <li>Выявление признаков угроз безопасности, связанных с фактами хищений или утрат ТМЦ, нарушениями режима безопасности сотрудниками.</li>
+          <li>Организация и проведение служебных проверок и расследований по выявленным фактам угроз безопасности объектов.</li>
+          <li>Инициация и организация выборочных инвентаризаций и пересчётов в товарных группах дорогостоящих товаров.</li>
+          <li>Взаимодействие с правоохранительными органами, специальными службами РФ, службами безопасности контрагентов и ЧОП.</li>
+          <li>Проверка технического и противопожарного состояния магазинов, наличие и состояние охранно-пожарной сигнализации и технических средств.</li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <div class="experience-title">ГК «Дженсер» — Специалист службы экономической безопасности</div>
+        <div class="experience-subtitle">Сентябрь 2015 — Февраль 2019</div>
+        <ul>
+          <li>Руководство, организация, обучение и контроль качества работы сотрудников ЧОО, обеспечивающих физическую охрану автоцентра и прилегающей территории.</li>
+          <li>Обеспечение кадровой безопасности: отбор кандидатов, предотвращение рисков со стороны персонала.</li>
+          <li>Координация мероприятий по установлению и поддержанию пропускного и внутриобъектовых режимов, контроль их соблюдения.</li>
+          <li>Сбор и анализ информации о признаках и фактах подготовки или совершения хищений ТМЦ на объектах предприятия.</li>
+          <li>Инициация и организация проведения выборочных инвентаризаций и пересчётов на складах.</li>
+          <li>Взаимодействие с правоохранительными органами, специальными службами РФ, службами безопасности контрагентов и ЧОП.</li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <div class="experience-title">ООО «ГК Спортмастер» — Начальник отдела по предотвращению потерь Московского филиала</div>
+        <div class="experience-subtitle">Февраль 2013 — Декабрь 2014</div>
+        <ul>
+          <li>Обеспечение кадровой безопасности: отбор кандидатов, предотвращение рисков со стороны персонала.</li>
+          <li>Координация мероприятий по установлению и поддержанию пропускного и внутриобъектовых режимов, контроль их соблюдения.</li>
+          <li>Проведение обучения персонала по вопросам безопасности.</li>
+          <li>Сбор и анализ информации о признаках и фактах подготовки или совершения хищений ТМЦ.</li>
+          <li>Осуществление оперативной деятельности на закрепленных объектах.</li>
+          <li>Разработка и применение организационно-правовых мер по нейтрализации внутреннего фрода.</li>
+          <li>Выявление угроз безопасности, связанных с хищениями, утратами ТМЦ и нарушениями режима сотрудниками.</li>
+          <li>Организация и проведение служебных проверок и расследований.</li>
+          <li>Инициация выборочных инвентаризаций в ТЗ-группах дорогостоящих товаров.</li>
+          <li>Взаимодействие с правоохранительными органами, службами безопасности контрагентов и ЧОП.</li>
+          <li>Проверка технического и противопожарного состояния магазинов, наличие и состояние ОП и ТС.</li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <div class="experience-title">УВД МВД РФ по САО г. Москвы — Заместитель начальника полиции по оперативной работе</div>
+        <div class="experience-subtitle">Июнь 1994 — Август 2012</div>
+        <ul>
+          <li>Организация и контроль оперативно-разыскной деятельности сотрудников отдела уголовного розыска.</li>
+          <li>Контроль за несением службы дежурной частью ОМВД.</li>
+          <li>Ведение документации, проведение занятий, служебных расследований.</li>
+          <li>Исполнение обязанностей в соответствии с должностной инструкцией и законодательством об ОРД.</li>
+          <li>Руководство коллективом из 26 человек.</li>
+          <li>Многократно поощрён: денежные премии, грамоты, фото на Доску почёта ГУВД Москвы, знак «Лучший сотрудник криминальной милиции», медали «За безупречную службу» трёх степеней, медаль «За службу в МУРе».</li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <div class="experience-title">Внутренние войска МВД РФ, в/ч 3533 — Начальник КЭЧ воинской части</div>
+        <div class="experience-subtitle">Июль 1992 — Июнь 1994</div>
+        <ul>
+          <li>Заключение договоров с ЖКХ, эксплуатация зданий и сооружений воинской части.</li>
+          <li>Контроль за экономным расходованием воды, газа, электроэнергии.</li>
+          <li>Контроль за использованием зданий и сооружений по назначению.</li>
+          <li>Руководство коллективом из 10 человек.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Образование и квалификация</h2>
+      <div class="education-item">
+        <div><strong>1992</strong> — КВВСКУ, инженер-строитель</div>
+      </div>
+      <div class="education-item">
+        <div><strong>1994</strong> — Московский институт РУБОПа, отдел муниципальной милиции САО г. Москвы</div>
+      </div>
+      <div class="education-item">
+        <div><strong>2011</strong> — Ежегодные экзамены профессиональной пригодности сотрудников ГУВД г. Москвы; аттестован для работы в полиции</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Дополнительно</h2>
+      <div class="additional-item">
+        <p><strong>Навыки:</strong> Умение систематизировать большой поток информации и делать обоснованные выводы. Опыт работы с поисковыми системами «СПАРК» и «КРОНОС». Уверенный пользователь ПК (MS Office, Windows).</p>
+      </div>
+      <div class="additional-item">
+        <p><strong>Личные качества:</strong> Ответственность, высокая работоспособность, обучаемость, навыки планирования и организации рабочего времени. Опыт ведения переговоров с представителями различных социальных слоёв.</p>
+      </div>
+      <div class="additional-item">
+        <p><strong>Иностранные языки:</strong> Русский — родной; Английский — A1 (начальный уровень).</p>
+      </div>
+      <div class="additional-item">
+        <p><strong>Водительские права:</strong> Категории B, C. Имеется собственный автомобиль.</p>
+      </div>
+    </section>
+
+    <footer>
+      Резюме обновлено: 11 декабря 2025 г.
+    </footer>
+  </div>
+</body>
+</html>
+
